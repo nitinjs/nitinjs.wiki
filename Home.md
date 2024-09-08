@@ -24,5 +24,5 @@ If you're considering software consulting services, it's important to:
 **Research consultants:** Look for consultants with relevant experience and expertise.\
 **Request proposals:** Get proposals from multiple consultants to compare offerings and pricing.\
 **Ask questions:** Don't hesitate to ask about the consultant's methodology, references, and success stories.\
-\
-Would you like to know more about specific software consulting services or discuss your particular needs? [Schedule a consultation now](https://calendly.com/nitin-jaysing/meet)\
+
+Would you like to know more about specific software consulting services or discuss your particular needs? [Schedule a consultation now](https://calendly.com/nitin-jaysing/meet)
